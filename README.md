@@ -2,6 +2,15 @@
 
 **Every morning someone asks them how they are. Every evening you know.**
 
+## Run it with Docker (one command)
+
+```bash
+docker compose up --build
+```
+Open http://localhost:8000 (family page) and http://localhost:8000/elder (the parent's app).
+No secret keys needed: without `GNANI_API_KEY` it starts in **demo mode**. For real voice,
+copy `.env.example` to `.env` and add your Gnani key first.
+
 > **Judges:** the 1-page solution pitch is [PITCH.md](PITCH.md) · demo video: [video/akela-nahi-demo.mp4](video/akela-nahi-demo.mp4) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7525267796491087872/)
 
 A daily voice check-in for parents who live alone, in their own language, built only on
