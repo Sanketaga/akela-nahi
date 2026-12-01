@@ -1,0 +1,16 @@
+services:
+  akela-nahi:
+    build: .
+    ports:
+      - "8000:8000"
+    # Optional: copy .env.example to .env and add GNANI_API_KEY for real voice.
+    # Without it the app starts in demo mode (no secret keys needed).
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - akela-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  akela-data:
